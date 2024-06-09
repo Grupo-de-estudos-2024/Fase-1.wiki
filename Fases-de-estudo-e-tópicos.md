@@ -8,97 +8,101 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
 
 ## Fase 1 - Fundamentos
 
-* ~~Introdução~~
-  * ~~Ementa~~
-  * ~~Linguagem~~
-  * ~~Ferramentas~~
-    * ~~git e git bash~~
-    * ~~vscode com extensão de live share~~
-    * ~~nodejs~~
-  * ~~Decidir como funcionará~~
-    * ~~Segunda, Quarta e Sexta: 21:00 > 22:30~~
-* ~~Ambiente de dev:~~
-  * ~~IDE (Integrated development environment)~~
-* ~~Declação de variáveis~~
-* ~~Tipos simples de variáveis~~
-* Operadores iniciais
-* Tipos complexos de variáveis
-* Instruções de Controle de fluxo
-  * If
-  * Switch
-  * Laços de repetição
-    * for
-    * while
-    * do
-  * Introdução à Error handling
-* Funções
-* Introdução à classes
-* Estruturas de dados
-  * Fila
-  * Pilha
-  * Árvore
-  * Árvore binária
-  * Grafos
-* High Order Functions
-* Promises
-* async/await
-* Projetos usando o conteúdo acima
+- ~~Introdução~~
+  - ~~Ementa~~
+  - ~~Linguagem~~
+  - ~~Ferramentas~~
+    - ~~git e git bash~~
+    - ~~vscode com extensão de live share~~
+    - ~~nodejs~~
+  - ~~Decidir como funcionará~~
+    - ~~Segunda, Quarta e Sexta: 21:00 > 22:30~~
+- ~~Ambiente de dev:~~
+  - ~~IDE (Integrated development environment)~~
+- ~~Declação de variáveis~~
+- ~~Tipos simples de variáveis~~
+  - [Material adicional](./2024-06-07-adicional.md)
+- Operadores iniciais
+- Tipos complexos de variáveis
+- Instruções de Controle de fluxo
+  - If
+  - Switch
+  - Laços de repetição
+    - for
+    - while
+    - do
+  - Introdução à Error handling
+- Funções
+- Introdução à classes
+- Estruturas de dados
+  - Fila
+  - Pilha
+  - Árvore
+  - Árvore binária
+  - Grafos
+- High Order Functions
+- Promises
+- async/await
+- Projetos usando o conteúdo acima
 
 Complementar:
-* Requisições
-* Uso básico do terminal
-* Publicação de código
-* Manipulação de arquivos
-* Git
-* Diferença entre declarações de variável
+
+- Requisições
+- Uso básico do terminal
+- Publicação de código
+- Manipulação de arquivos
+- Git
+- Diferença entre declarações de variável
 
 ## Fase 2 - Desenvolvimento Web
 
-* Introdução
-  * O que é desenvolvimento web
-  * Linguagens
-  * Ferramentas
-* HTML
-  * Elementos
-  * Atributos
-  * Formulários
-  * ...
-* CSS
-  * CSS básico
-  * Responsividade
-  * ...
-* JS com DOM
-  * Manipulação de páginas
-  * Uso de localstorage
-  * ...
-* Projetos usando o conteúdo acima
+- Introdução
+  - O que é desenvolvimento web
+  - Linguagens
+  - Ferramentas
+- HTML
+  - Elementos
+  - Atributos
+  - Formulários
+  - ...
+- CSS
+  - CSS básico
+  - Responsividade
+  - ...
+- JS com DOM
+  - Manipulação de páginas
+  - Uso de localstorage
+  - ...
+- Projetos usando o conteúdo acima
 
 Complementar:
-* Como hospedar websites
-* Design de websites
+
+- Como hospedar websites
+- Design de websites
 
 ## Fase 3 - Desenvolvimento de Webservers
 
-* Introdução
-  * O que é um webserver
-  * Biblioteca
-  * Ferramentas
-* Protocolo HTTP
-* REST
-* Projeto CRUD
-* Persistência
-* Projetos usando o conteúdo acima
+- Introdução
+  - O que é um webserver
+  - Biblioteca
+  - Ferramentas
+- Protocolo HTTP
+- REST
+- Projeto CRUD
+- Persistência
+- Projetos usando o conteúdo acima
 
 Complementar:
-* Como hospedar um webserver
-* CORS
-* Banco de dados relacionais
-* Banco de documentos
-* Banco chave valor
-* Autenticação e autorização
+
+- Como hospedar um webserver
+- CORS
+- Banco de dados relacionais
+- Banco de documentos
+- Banco chave valor
+- Autenticação e autorização
 
 ## Fase 4 - Engenharia de Software
 
-* O que é engenharia de software
-* Design patterns
-* Design de sistemas
+- O que é engenharia de software
+- Design patterns
+- Design de sistemas
