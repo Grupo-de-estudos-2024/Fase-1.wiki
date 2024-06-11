@@ -19,11 +19,13 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
     - ~~Segunda, Quarta e Sexta: 21:00 > 22:30~~
 - ~~Ambiente de dev:~~
   - ~~IDE (Integrated development environment)~~
-- ~~Declação de variáveis~~
-- ~~Tipos simples de variáveis~~
+- ~~Declação de variáveis~~ [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-05)
+- ~~Tipos simples de variáveis~~ [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-07)
   - [Material adicional](./2024-06-07-adicional.md)
-- Operadores iniciais
+- ~~Operadores iniciais~~ [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-09)
 - Tipos complexos de variáveis
+  - Arrays [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-10)
+  - Objects
 - Instruções de Controle de fluxo
   - If
   - Switch
