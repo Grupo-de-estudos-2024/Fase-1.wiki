@@ -48,8 +48,10 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
   - Árvore binária
   - Grafos
 - High Order Functions
+- Outro pequeno projeto?
 - Promises
 - async/await
+- Bibliotecas
 - Projetos usando o conteúdo acima
 
 Complementar:
