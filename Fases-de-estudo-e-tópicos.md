@@ -20,12 +20,13 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
 - ~~Ambiente de dev:~~
   - ~~IDE (Integrated development environment)~~
 - ~~Declação de variáveis~~ [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-05)
-- ~~Tipos simples de variáveis~~ [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-07)
+- ~~Tipos primitivos de variáveis~~ [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-07)
   - [Material adicional](./2024-06-07-adicional.md)
 - ~~Operadores iniciais~~ [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-09)
 - Tipos complexos de variáveis
   - Arrays [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-10)
-  - Objects
+  - Objects [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-12)
+  - Lista de exercícios
 - Instruções de Controle de fluxo
   - If
   - Switch
@@ -35,10 +36,14 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
     - do
   - Introdução à Error handling
 - Funções
+- Pequeno projeto?
 - Introdução à classes
+  - Métodos
 - Estruturas de dados
   - Fila
   - Pilha
+  - Matriz 2d
+  - Matriz nd
   - Árvore
   - Árvore binária
   - Grafos
@@ -54,7 +59,12 @@ Complementar:
 - Publicação de código
 - Manipulação de arquivos
 - Git
-- Diferença entre declarações de variável
+- Diferença entre declarações de variável (let, const, var)
+- Leitura e interpretação de erros
+  - Erros comuns
+  - Stacktrace
+- Serialização de dados
+  - JSON
 
 ## Fase 2 - Desenvolvimento Web
 
