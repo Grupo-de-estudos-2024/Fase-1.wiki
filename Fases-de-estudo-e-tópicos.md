@@ -24,9 +24,9 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
   - [Material adicional](./2024-06-07-adicional.md)
 - ~~Operadores iniciais~~ [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-09)
 - Tipos complexos de variáveis
-  - Arrays [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-10)
-  - Objects [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-12)
-  - Lista de exercícios
+  - ~~Arrays [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-10)~~
+  - ~~Objects [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-12)~~
+  - ~~Lista de exercícios(https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-14)~~
 - Instruções de Controle de fluxo
   - If
   - Switch
