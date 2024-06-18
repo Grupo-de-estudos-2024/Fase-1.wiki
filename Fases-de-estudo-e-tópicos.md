@@ -28,7 +28,11 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
   - ~~Objects [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-12)~~
   - ~~Lista de exercícios(https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-14)~~
 - Instruções de Controle de fluxo
-  - If
+  - ~~If, if else, else (https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-17)~~
+    - ~~Demonstrações~~
+    - Expressões booleana, semi-booleana
+    - ~~Receber input do usuário~~
+    - Exercícios
   - Switch
   - Laços de repetição
     - for
