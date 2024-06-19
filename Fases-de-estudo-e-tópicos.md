@@ -118,6 +118,7 @@ Complementar:
 - Banco de documentos
 - Banco chave valor
 - Autenticação e autorização
+- Orientação a objeto
 
 ## Fase 4 - Engenharia de Software
 
