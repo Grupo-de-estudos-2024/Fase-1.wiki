@@ -41,7 +41,7 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
   - Introdução à Error handling
 - Funções
 - Pequeno projeto?
-- Introdução à classes
+- Introdução à classes -> Chamar LucasRatzz
   - Métodos
 - Estruturas de dados
   - Fila
