@@ -30,9 +30,9 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
 - Instruções de Controle de fluxo
   - ~~If, if else, else (https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-17)~~
     - ~~Demonstrações~~
-    - Expressões booleana, semi-booleana
+    - ~~Expressões booleana, semi-booleana (truthy e falsy) (https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-19)~~
     - ~~Receber input do usuário~~
-    - Exercícios
+    - ~~Exercícios (https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-19)~~
   - Switch
   - Laços de repetição
     - for
@@ -62,9 +62,9 @@ Complementar:
 
 - Requisições
 - Uso básico do terminal
-- Publicação de código
 - Manipulação de arquivos
 - Git
+  - Publicação de código
 - Diferença entre declarações de variável (let, const, var)
 - Leitura e interpretação de erros
   - Erros comuns
