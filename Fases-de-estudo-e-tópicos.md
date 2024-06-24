@@ -35,9 +35,10 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
     - ~~Exercícios (https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-19)~~
   - Switch
   - Laços de repetição
-    - for
     - while
-    - do
+    - do while
+    - for
+    - for of
   - Introdução à Error handling
 - Funções
 - Pequeno projeto?
