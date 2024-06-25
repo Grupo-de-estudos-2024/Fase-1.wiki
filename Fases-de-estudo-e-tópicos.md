@@ -33,8 +33,8 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
     - ~~Expressões booleana, semi-booleana (truthy e falsy) (https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-19)~~
     - ~~Receber input do usuário~~
     - ~~Exercícios (https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-19)~~
-  - Switch
-  - Laços de repetição
+  - ~~[Switch](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-24)~~
+  - Laços de repetição (loops)
     - while
     - do while
     - for
@@ -62,6 +62,7 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
 Complementar:
 
 - Requisições
+- Recursão
 - Uso básico do terminal
 - Manipulação de arquivos
 - Git
@@ -126,3 +127,4 @@ Complementar:
 - O que é engenharia de software
 - Design patterns
 - Design de sistemas
+- Big O Notation
