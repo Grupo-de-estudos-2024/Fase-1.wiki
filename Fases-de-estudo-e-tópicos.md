@@ -26,13 +26,13 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
 - Tipos complexos de variáveis
   - ~~Arrays [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-10)~~
   - ~~Objects [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-12)~~
-  - ~~Lista de exercícios(https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-14)~~
+  - ~~[Lista de exercícios](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-14)~~
 - Instruções de Controle de fluxo
-  - ~~If, if else, else (https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-17)~~
+  - ~~[If, if else, else](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-17)~~
     - ~~Demonstrações~~
-    - ~~Expressões booleana, semi-booleana (truthy e falsy) (https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-19)~~
+    - ~~[Expressões booleana, semi-booleana (truthy e falsy)](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-19)~~
     - ~~Receber input do usuário~~
-    - ~~Exercícios (https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-19)~~
+    - ~~[Exercícios](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-19)~~
   - ~~[Switch](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-24)~~
   - Laços de repetição (loops)
     - while
