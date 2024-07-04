@@ -35,7 +35,7 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
     - ~~[Exercícios](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-19)~~
   - ~~[Switch](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-24)~~
   - Laços de repetição (loops)
-    - while
+    - ~~while~~
     - do while
     - for
     - for of
