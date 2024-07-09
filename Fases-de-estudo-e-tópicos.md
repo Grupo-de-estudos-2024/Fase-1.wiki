@@ -74,6 +74,7 @@ Complementar:
   - Stacktrace
 - Serialização de dados
   - JSON
+- [SQL](./SQL.md)
 
 ## Fase 2 - Desenvolvimento Web
 
