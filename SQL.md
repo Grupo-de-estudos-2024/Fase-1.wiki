@@ -22,10 +22,13 @@ No futuro (Na fase 3 do grupo de estudos) iremos aprender a projetar e manter ba
     - Diferentes especificações da linguagem
       - TSQL, PL/pgSQL, PL/SQL, SQL/PSM, SQL
 - Instalação de banco de dados local
-  - DBs e RDBMS
 - SQL
-  - Sintaxe de consultas
   - DBs e RDBMS
+  - Mostrar diagrama ER
+  - Sintaxe de consultas
+    - [Referêcia de sintaxe w3schools](https://www.w3schools.com/sql/sql_select.asp)
+      - Também ver seções distinct, where, order by, and, or not
+    - [SQL escrito](./select.sql)
   - Sintaxe de inserção de dados
   - Sintaxe de atualização de dados
   - Sintaxe de exclusão de dados
