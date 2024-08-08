@@ -23,7 +23,7 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
 - ~~Tipos primitivos de variáveis~~ [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-07)
   - [Material adicional](./2024-06-07-adicional.md)
 - ~~Operadores iniciais~~ [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-09)
-- Tipos complexos de variáveis
+- ~~Tipos complexos de variáveis~~
   - ~~Arrays [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-10)~~
   - ~~Objects [notas](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-12)~~
   - ~~[Lista de exercícios](https://github.com/Grupo-de-estudos-2024/Fase-1/tree/main/2024-06-14)~~
@@ -37,9 +37,9 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
   - Laços de repetição (loops)
     - ~~while~~
     - ~~do while~~
-    - for
-    - for of
-  - Introdução à Error handling
+    - ~~for~~
+    - ~~for of~~
+  - ~~Introdução à Error handling~~
 - Funções
 - Lista de exercícios
 - Pequeno projeto?
