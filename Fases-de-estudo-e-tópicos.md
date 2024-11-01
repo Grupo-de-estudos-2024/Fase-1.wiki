@@ -40,11 +40,19 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
     - ~~for~~
     - ~~for of~~
   - ~~Introdução à Error handling~~
-- Funções
-- Lista de exercícios
-- Pequeno projeto?
-- Introdução à classes -> Chamar LucasRatzz
+- ~~Funções~~
+- ~~Lista de exercícios~~
+- ~~Pequeno projeto~~
+- Introdução à classes ->
+  - ~~Chamar LucasRatzz~~
+  - Propriedades
   - Métodos
+  - construtores
+  - acessibilidade
+  - herança
+  - overwriting
+  - exercícios
+  - exercício mais realista
 - Estruturas de dados
   - Fila
   - Pilha
