@@ -43,15 +43,15 @@ Devido à natureza do estudo de programação, que tende a não ser linear, alte
 - ~~Funções~~
 - ~~Lista de exercícios~~
 - ~~Pequeno projeto~~
-- Introdução à classes ->
+- ~~Introdução à classes~~
   - ~~Chamar LucasRatzz~~
-  - Propriedades
-  - Métodos
-  - construtores
-  - acessibilidade
-  - herança
-  - overwriting
-  - exercícios
+  - ~~Propriedades~~
+  - ~~Métodos~~
+  - ~~construtores~~
+  - ~~acessibilidade~~
+  - ~~herança~~
+  - ~~overring~~
+  - ~~exercícios~~
   - exercício mais realista
 - Estruturas de dados
   - Fila
@@ -110,6 +110,7 @@ Complementar:
 
 - Como hospedar websites
 - Design de websites
+- Armazenamento de senhas
 
 ## Fase 3 - Desenvolvimento de Webservers
 
